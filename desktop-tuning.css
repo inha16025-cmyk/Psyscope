@@ -12,8 +12,8 @@
   .paper p,
   .methods-note p:last-child,
   .sources p,
-  .briefing p { font-size: 15px; }
-  .paper p { grid-column: 2; grid-row: 2; max-width: 860px; font-size: 16px; line-height: 1.72; }
+  .briefing p { font-size: 15px; line-height: 1.52; }
+  .paper p { grid-column: 2; grid-row: 2; max-width: 860px; font-size: 16px; line-height: 1.52; }
   .section-note,
   .calendar-sub { font-size: 13px; }
   .reading-section .section-heading { gap: 0; }
@@ -30,7 +30,7 @@
   .paper > div { min-width: 0; padding-right: 8px; }
   .paper-meta { margin-bottom: 12px; }
   .paper h3 { margin-bottom: 9px; }
-  .paper p { font-size: 14px; line-height: 1.72; }
+  .paper p { font-size: 14px; line-height: 1.52; }
   .save { width: 26px; height: 26px; }
   .sources { padding-left: 6.5vw; padding-right: 6.5vw; }
 }
@@ -50,3 +50,12 @@
 .dark #socialRequest { border-color: #c9958a; background: #c9958a; color: #201b18; }
 .dark .request-note small { color: rgba(19,32,25,.74); }
 @media (max-width: 760px) { .request-note { gap: 9px; margin-top: 17px; padding: 11px 11px; } .moon-mark { width: 22px; height: 22px; } .social-mark { width: 22px; height: 22px; flex-basis: 22px; } .request-note b { font-size: 12px; } .request-note small { font-size: 11px; } .request-note i { font-size: 9px; } }
+/* body line-height tightening — loaded last so it overrides refinement/live/style */
+.paper p { line-height: 1.52; }
+.briefing p,
+.methods-note p:last-child,
+.sources p { line-height: 1.52; }
+/* conference timeline detail lines */
+.timeline small { display: block; margin-top: 3px; line-height: 1.48; }
+.timeline .conf-line { display: block; }
+.timeline .conf-line + .conf-line { margin-top: 2px; }
