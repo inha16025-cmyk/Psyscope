@@ -27,7 +27,7 @@
 <body>
   <header class="topbar">
     <a class="wordmark" href="#top"><span>PSYCH</span><em>SCOPE</em></a>
-    <p class="edition">WEEKLY RESEARCH DESK · 19 DEC 2026</p>
+    <p class="edition">WEEKLY RESEARCH DESK · 20 DEC 2026</p>
     <div class="header-actions"><button class="mode-btn" id="modeButton" aria-label="다크 모드 전환">DARK</button><button class="saved-btn" id="savedButton" aria-label="저장한 글 보기">BOOKMARKS <span id="savedCount">0</span></button></div>
   </header>
 
@@ -54,7 +54,7 @@
       <div class="section-heading"><span>03</span><h2>일반분과</h2><p class="section-note inline" id="nonClinicalStatus">사회·성격 · 산업·조직 · 인지 등 타분과 논문</p></div>
       <aside id="socialRequest" class="request-note" hidden aria-label="소셜미디어 테마 편집 요청"><svg class="social-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h12c4 0 4 6 8 6h2"/><path d="M5 22h7c4 0 4-6 8-6h7"/><circle cx="5" cy="10" r="2"/><circle cx="27" cy="16" r="2"/><circle cx="5" cy="22" r="2"/></svg><p><b>REQUESTED DIG · SOCIAL FEED</b><small>매주 목요일 · 하정진 선생님 · 11.12—12.03</small></p><i>04 WEEKS</i></aside>
       <div id="nonClinicalList" class="paper-list"></div>
-      <aside class="methods-note"><p class="eyebrow">METHOD NOTE</p><h3>검정력: ‘효과가 있는데 놓칠 확률’을 미리 계산하는 값입니다.</h3><p>검정력은 실제로 효과가 있을 때 그 연구가 통계적으로 유의한 결과를 얻을 확률(1−β)로, 유의수준과 효과크기, 표본 크기, 설계에 따라 정해지며 관례적으로 .80 이상을 최소 기준으로 삼습니다(Cohen, 1992). 자료를 모으기 전에 표본 크기를 정할 때, 그리고 유의하지 않은 결과를 ‘효과 없음’으로 읽어도 되는지 판단할 때 필요하며, 최소 관심 효과크기를 먼저 정하고 그 크기를 탐지할 수 있는지를 따지는 것이 핵심입니다(Lakens, 2022). 흔한 해석 오류는 이미 얻은 자료로 ‘사후 검정력’을 계산하는 것(관측된 p값에 따라 정해져 새 정보를 주지 않습니다, Hoenig &amp; Heisey, 2001), 검정력이 높으면 효과크기가 크다고 오해하는 것, 표본이 작은 연구의 유의하지 않은 결과를 효과 부재의 증거로 받아들이는 것입니다. <a href="https://doi.org/10.1037/0033-2909.112.1.155" rel="noreferrer">Cohen, 1992</a> · <a href="https://doi.org/10.1525/collabra.33267" rel="noreferrer">Lakens, 2022</a> · <a href="https://doi.org/10.1198/000313001300339897" rel="noreferrer">Hoenig &amp; Heisey, 2001</a></p></aside>
+      <aside class="methods-note"><p class="eyebrow">METHOD NOTE</p><h3>측정불변성: ‘같은 점수’가 집단·시점 사이에서 같은 것을 재고 있는지 확인하는 절차입니다.</h3><p>측정불변성은 같은 척도가 집단(성별·연령·문화 등)이나 시점 사이에서 동일한 구성개념을 같은 방식으로 측정하는지, 즉 요인 구조와 적재값·절편이 동등한지를 확인하는 것입니다(Meredith, 1993). 형태(configural)→약(metric, 적재)→강(scalar, 절편)→엄격(strict, 잔차) 불변성 순으로 제약을 더해 가며 검증하고(Putnick &amp; Bornstein, 2016), 집단 간 평균 차이나 시점 간 변화를 비교하거나 집단별 관계를 비교하기 전에 반드시 필요합니다. 흔한 해석 오류는 표본이 크면 거의 항상 유의해지는 Δχ² 하나로만 판단하는 것(ΔCFI·ΔRMSEA 등 대안 적합도 지표 차이를 함께 보고 ΔCFI ≤ .01 같은 기준을 적용: Cheung &amp; Rensvold, 2002; Chen, 2007), 강 불변성이 성립하지 않았는데 관측 점수 평균을 그대로 비교하는 것, 불변성이 깨진 것을 척도의 무용으로 단정하거나 부분 불변성 여부를 확인하지 않는 것입니다. <a href="https://doi.org/10.1007/BF02294825" rel="noreferrer">Meredith, 1993</a> · <a href="https://doi.org/10.1016/j.dr.2016.06.004" rel="noreferrer">Putnick &amp; Bornstein, 2016</a> · <a href="https://doi.org/10.1207/S15328007SEM0902_5" rel="noreferrer">Cheung &amp; Rensvold, 2002</a> · <a href="https://doi.org/10.1080/10705510701301834" rel="noreferrer">Chen, 2007</a></p></aside>
     </section>
 
     <section class="reading-section toned" id="conferences">
@@ -79,6 +79,6 @@
   </main>
   <aside class="bookmarks-panel" id="bookmarksPanel" aria-hidden="true"><div class="bookmarks-sheet"><div class="bookmarks-head"><p class="eyebrow">SAVED READING</p><button id="bookmarksClose" aria-label="닫기">×</button></div><h2>저장한 논문</h2><div class="export-actions" aria-label="저장 목록 내보내기"><button id="exportRis" type="button">RIS 내려받기</button><button id="exportBib" type="button">BibTeX 내려받기</button><button id="copyDois" type="button">DOI 복사</button></div><p class="export-note">Zotero·EndNote·Mendeley에는 RIS, LaTeX에는 BibTeX를 사용하세요.</p><div id="bookmarksList"></div></div></aside>
   <footer><span>PSYCH SCOPE</span><span>NOT CLINICAL ADVICE · A PERSONAL RESEARCH READER</span><span>v0.2</span></footer>
-  <script src="app.js?v=89"></script>
+  <script src="app.js?v=90"></script>
 </body>
 </html>
